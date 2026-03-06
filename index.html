@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>John Carl Espejo | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo"><span class="logo-box">///</span>ESPEJO</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><button id="theme-toggle">🌙</button></li>
+    </ul>
+    <button id="hamburger">☰</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero section-fade" id="home">
+  <div class="hero-text">
+    <h1>HI, I'M <span class="typing"></span></h1>
+    <h2 class="typing-role"></h2>
+    <p>I build modern, responsive websites using HTML, CSS, and JavaScript. I enjoy creating beautiful user interfaces.</p>
+    <p class="contact-info">📞 09394603507<br>📍 Asingan, Pangasinan, Philippines</p>
+    <button class="btn glowing">Download CV</button>
+  </div>
+  <div class="hero-image">
+    <div class="hexagon">
+      <img src="https://lh3.googleusercontent.com/a/ACg8ocIy95uVcVpS0GCF0ejctWEq-YxdZyvDOz1nd_R-cI_qgz2xkk8b=s360-c-no" alt="John Carl Espejo" />
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section-fade" id="about">
+  <h2>About Me</h2>
+  <p>Hello! I'm John Carl Espejo, a Front-End Designer from Asingan, Pangasinan, Philippines. I create responsive layouts, clean UI designs, and interactive websites.</p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills section-fade" id="skills">
+  <h2>My Skills</h2>
+  <div class="skill-container">
+    <div class="skill-card"><span>HTML</span><div class="skill-bar"><div class="skill-fill" data-skill="90%"></div></div></div>
+    <div class="skill-card"><span>CSS</span><div class="skill-bar"><div class="skill-fill" data-skill="85%"></div></div></div>
+    <div class="skill-card"><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" data-skill="75%"></div></div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects section-fade" id="projects">
+  <h2>Projects</h2>
+  <div class="project-container">
+    <div class="project-card">
+      <img src="https://via.placeholder.com/250x150?text=Portfolio+Website" alt="Portfolio Website" />
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio website design.</p>
+    </div>
+    <div class="project-card">
+      <img src="https://via.placeholder.com/250x150?text=Landing+Page" alt="Landing Page" />
+      <h3>Landing Page</h3>
+      <p>Modern responsive landing page.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section-fade" id="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit" class="btn glowing">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 John Carl Espejo | Front End Designer</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
